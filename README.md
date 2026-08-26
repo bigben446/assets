@@ -36,7 +36,8 @@ python upload.py --crop 560,90 cc-switch pr-6332 shot.png
 `--crop LEFT,TOP` 按左上角偏移裁剪，截图去掉侧边栏用——**发之前务必检查截图里有没有
 不该公开的内容**（会话列表、路径、文件名都算）。
 
-本地 clone 位置写死在脚本开头的 `PUBLIC_REPO` / `PRIVATE_REPO`，换机器改这两行。
+本地 clone 位置写死在脚本开头的 `PUBLIC_REPO` / `PRIVATE_REPO`（当前为
+`d:/BenHaijing/colab-win/prog/assets` 与 `.../prog/assets-private`），换机器改这两行。
 
 ## 链接形式
 

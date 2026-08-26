@@ -23,8 +23,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-PUBLIC_REPO = Path(r"d:/BenHaijing/colab-win/assets")
-PRIVATE_REPO = Path(r"d:/BenHaijing/colab-win/assets-private")
+PUBLIC_REPO = Path(r"d:/BenHaijing/colab-win/prog/assets")
+PRIVATE_REPO = Path(r"d:/BenHaijing/colab-win/prog/assets-private")
 PUBLIC_RAW = "https://raw.githubusercontent.com/bigben446/assets/main"
 
 # push 必须用 noreply 邮箱，否则被 GitHub 的邮箱隐私设置拒绝
